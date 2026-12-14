@@ -15,6 +15,13 @@ crypto{z3n_0f_pyth0n}
 ```
 ### ASCII
 
+First i have saved the given array in variable named numbers , created the empty string with name flag.
+Used the for loop , in it converted the numbers to ASCII formate and added it to the empty string flag
+and print it and the output is flag.
+```
+crypto{ASCII_pr1nt4bl3}
+```
+
 
 
 
