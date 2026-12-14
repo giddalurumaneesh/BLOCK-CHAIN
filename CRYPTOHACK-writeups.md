@@ -59,8 +59,7 @@ print(base_64)
 
 ## Bytes and Big Integers
 
-
-
+At first i have imported the crypto.Until.number and long_to_bytes . Then i stored the given number in a variable called number , then i converted it to bytes using long_to_bytes as it only accepts integer so i use int before number . Then converted it to noraml string using decode and got the output that is flag.
 ```
 crypto{3nc0d1n6_4ll_7h3_w4y_d0wn}
 ```
@@ -68,7 +67,8 @@ crypto{3nc0d1n6_4ll_7h3_w4y_d0wn}
 from Crypto.Util.number import long_to_bytes
 number="11515195063862318899931685488813747395775516287289682636499965282714637259206269"
 bytes_data=long_to_bytes(int(number))
-print(bytes_data.decode())
+raw=bytes_data.decode()
+print(raw)
 ```
 
 
