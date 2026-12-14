@@ -22,7 +22,13 @@ and print it and the output is flag.
 crypto{ASCII_pr1nt4bl3}
 ```
 
-### 
+### Hex
+
+First i have saved the given hexadecimal number in a variable named number. Then i used the bytes.fromhex()
+function and .decode() to get the output and the output is the flag.
+```
+crypto{You_will_be_working_with_hex_strings_a_lot}
+```
 
 
 
