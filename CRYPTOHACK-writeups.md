@@ -42,10 +42,13 @@ number="63727970746f7b596f755f77696c6c5f62655f776f726b696e675f776974685f6865785f
 print(bytes.fromhex(number).decode())
 ```
 
-### Bytes and Big Integers
+### Base64
 
+At first I have imported the base64 library ,then i stored the given data in variable called number.Then converted the hexadecimal given data to raw binary , then converted the raw binary to base64 using base64.b64encode and simultaneously decoded to normal string form and the output is the required flag.
 
-
+```
+crypto/Base+64+Encoding+is+Web+Safe/
+```
 ```
 import base64
 number="72bca9b68fc16ac7beeb8f849dca1d8a783e8acf9679bf9269f7bf"
@@ -53,6 +56,7 @@ bytes_data=bytes.fromhex(number)
 base_64=base64.b64encode(bytes_data).decode()
 print(base_64)
 ```
+
 
 
 
