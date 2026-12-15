@@ -95,7 +95,30 @@ print(raw)
 
 ## XOR Properties
 
+At first i have converted the given key1 to bytes and then into integer by using int.from_byte() function
+then got the key1 . As similar i have converted the key2 ^ key3 into integers and also flag^key1^key2^key3 too .Then i have performed the xor operation in between the flag xor and key1 and key2 xor key3 and finally got the output as required flag (property used is identity and self-inverse)
+```
+crypto{x0r_i5_ass0c1at1v3}
+```
+```
+KEY1="a6c8b6733c9b22de7bc0253266a3867df55acde8635e19c73313"
+KEY1_BYTES=bytes.fromhex(KEY1)
+key1_int=int.from_bytes(KEY1_BYTES, byteorder='big')
+KEY2_KEY3="c1545756687e7573db23aa1c3452a098b71a7fbf0fddddde5fc1"
+KEY2_KEY3_BYTES=bytes.fromhex(KEY2_KEY3)
+key2_key3_bytes=int.from_bytes(KEY2_KEY3_BYTES, byteorder='big')
+FLAG_KEY1_KEY3_KEY2="04ee9855208a2cd59091d04767ae47963170d1660df7f56f5faf"
+FLAG_KEY1_KEY3_KEY2_BYTES=bytes.fromhex(FLAG_KEY1_KEY3_KEY2)
+flag_key1_key3_key2_bytes=int.from_bytes(FLAG_KEY1_KEY3_KEY2_BYTES, byteorder='big')
+FLAG=flag_key1_key3_key2_bytes ^ key1_int^key2_key3_bytes
+raw=FLAG.to_bytes((FLAG.bit_length() + 7) // 8, byteorder='big').decode()
+print(raw)
+```
 
-
+## Favourite byte
+```
+```
+```
+```
 
 
