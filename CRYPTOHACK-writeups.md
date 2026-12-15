@@ -71,6 +71,29 @@ raw=bytes_data.decode()
 print(raw)
 ```
 
+## XOR Starter
+
+At first i have stored the given string in the variable named string_1 then converted it into the ASCII format then performed the XOR gate operations then converted into the normal string and the new string is aloha . Used the output string in the flag format.
+```
+crypto{aloha}
+```
+```
+string_1="label"
+ASCII=[]
+for num in string_1:
+    ASCII.append(ord(num))
+print(ASCII)
+xor_data=[]
+for num2 in ASCII:
+    xor_data.append(num2^13)
+print(xor_data)
+raw=""
+for num3 in xor_data:
+    raw = raw + chr(num3)
+print(raw)
+```
+
+## XOR Properties
 
 
 
