@@ -137,6 +137,27 @@ for key in range(256):
         print(decoded_text)
         break
 ```
+## You either know, XOR you don't
+
+At first 
+
+
+```
+crypto{1f_y0u_Kn0w_En0uGH_y0u_Kn0w_1t_4ll}
+```
+```
+number="0e0b213f26041e480b26217f27342e175d0e070a3c5b103e2526217f27342e175d0e077e263451150104"
+bytes_data=bytes.fromhex(number)
+
+key = "myXORkey"
+decoded_text = ""
+
+for index in range(len(bytes_data)):
+    key_character = key[index % len(key)]
+    decoded_text += chr(bytes_data[index] ^ ord(key_character))
+
+print(decoded_text)
+```
 
 
 
