@@ -116,9 +116,27 @@ print(raw)
 ```
 
 ## Favourite byte
+
+At first i have stored given number in number variable then converted it into bytes . Then i have used the for loop to compare the key with number to get the required flag by xor operation  , decoded it into ascii and compared the output with the flag format using for if condition finally got the output .
+```
+crypto{0x10_15_my_f4v0ur173_by7e}
 ```
 ```
+number="73626960647f6b206821204f21254f7d694f7624662065622127234f726927756d"
+ciphertext = bytes.fromhex(number)
+
+for key in range(256):
+    for byte in ciphertext:
+        decoded_bytes = bytes(byte ^ key)
+        try:
+            decoded_text = decoded_bytes.decode("ascii")
+        except UnicodeDecodeError:
+            continue
+
+    if decoded_text.startswith("crypto{"):
+        print(decoded_text)
+        break
 ```
-```
+
 
 
