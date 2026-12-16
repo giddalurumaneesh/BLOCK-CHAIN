@@ -137,26 +137,35 @@ for key in range(256):
         print(decoded_text)
         break
 ```
+
 ## You either know, XOR you don't
 
-At first 
-
-
-```
-crypto{1f_y0u_Kn0w_En0uGH_y0u_Kn0w_1t_4ll}
-```
+At first to find the key so i converted the given hex to bytes and compared it with the flag format "crypto{" by doing the xor operation for each of the element in the bytes data and flag format got the output as "myXORke" and added the letter y at the end .
+Used the given key to get the output by performing the xor operations with the discovered key and given hexa number and got the output is required flag.
 ```
 number="0e0b213f26041e480b26217f27342e175d0e070a3c5b103e2526217f27342e175d0e077e263451150104"
 bytes_data=bytes.fromhex(number)
 
-key = "myXORkey"
+clue = "crypto{"
+discovered_key = ""
+
+for i in range(len(clue)):
+    discovered_key += chr(bytes_data[i] ^ ord(clue[i]))
+
+print(discovered_key) 
+
+discovered_key = "myXORkey" 
 decoded_text = ""
 
 for index in range(len(bytes_data)):
-    key_character = key[index % len(key)]
+    key_character = discovered_key[index % len(discovered_key)]
     decoded_text += chr(bytes_data[index] ^ ord(key_character))
 
 print(decoded_text)
+```
+```
+crypto{1f_y0u_Kn0w_En0uGH_y0u_Kn0w_1t_4ll}
+
 ```
 
 
